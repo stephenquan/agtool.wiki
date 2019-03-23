@@ -1,7 +1,7 @@
 Welcome to the ArcGIS Online tool
 
     agtool login
-    agtool updateItem -i /tmp/hello.txt -o Documents/hello.txt
+    agtool updateItem Documents/hello.txt -i /tmp/hello.txt
     agtool updateItem Documents/hello.txt -description "{description}"
     agtool updateItem Documents/hello.txt -snippet "{snippet}"
     agtool updateItem Documents/hello.txt -licenseInfo "{licenseInfo}"
